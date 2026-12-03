@@ -1,0 +1,264 @@
+GD FORGE 4.8 | Diagnostic log
+Model: C_Bracket.stl
+Dimensions: 60 x 48 x 120 mm
+Material: alsi10mg
+Features: 8
+Settings: {"fraction":0.18,"minRadius":0.06666666666666667,"blend":0.15,"branches":3,"frameStyle":"balanced","adapt":true,"envelope":true,"resolution":320,"projection":true,"clearance":0.05,"force":1000,"direction":[0,0,-1],"elasticModulus":70000,"poisson":0.33,"yieldStrength":230,"preferGPU":true,"allowSoftwareGPU":true,"symmetry":[true,false,false],"loadSymmetry":[false,false,false],"density":2670,"damping":0.02,"safetyTarget":2,"memberScale":{},"microPattern":"voronoi","microDensity":0.45,"microStrands":6,"microTwist":1,"microSymmetric":true,"microSeed":1,"branchProfile":0,"branchAspect":0.6,"deflectionTarget":0,"loadBuildup":0.12,"supportBuildup":0,"bossBlend":0.03,"bossFlare":0.7,"bossFlareLength":2,"noBossWrap":true,"manualPaths":false}
+Result: {"quality":"preview","backend":"WebGPU compute","timings":{"domain":0,"graph":29.19999998807907,"field":750.3000000119209,"mesh":81.30000001192093,"total":860.8000000119209},"mesh":{"triangles":194974,"boundaryEdges":0,"components":7},"retopo":null,"graph":{"nodes":115,"edges":253},"solver":{"maxStress":56.00460631776954,"displacementMm":0.05607025576740463,"frequency":1234.3863140249675,"cases":[{"name":"Статика","maxStress":56.00460631776954,"displacementMm":0.05607025576740463}],"buckling":3.7352177457450884},"design":{"score":42.4,"safety":1.3661843465920056,"massRatio":0.6117753934505663},"warnings":["Меш содержит 7 отдельных компонентов. Проверьте соединение площадок и колец.","Контакты моделируются как упругие соединения без проскальзывания и раскрытия. Это приближённая проверка, не объёмный расчёт контакта."]}
+--- Actions ---
+[00:31:56] Расчёт: preview; WebGPU compute; 262 мс; 14348 треуг.
+[00:32:01] Модель: C_Bracket.stl: 60.0 × 48.0 × 120.0 мм
+[00:32:01] Расчёт: preview; WebGPU compute; 261 мс; 13926 треуг.
+[00:32:18] Параметр: allowSoftwareGPU: true
+[00:32:18] Расчёт: preview; WebGPU compute; 102 мс; 13926 треуг.
+[00:32:21] Расчёт: interactive; WebGPU compute; 10 мс; 13912 треуг.
+[00:32:21] Расчёт: interactive; WebGPU compute; 26 мс; 14320 треуг.
+[00:32:21] Расчёт: interactive; WebGPU compute; 20 мс; 14648 треуг.
+[00:32:22] Расчёт: interactive; WebGPU compute; 18 мс; 15296 треуг.
+[00:32:22] Расчёт: interactive; WebGPU compute; 11 мс; 15340 треуг.
+[00:32:22] Расчёт: interactive; WebGPU compute; 13 мс; 15344 треуг.
+[00:32:22] Расчёт: interactive; WebGPU compute; 11 мс; 15380 треуг.
+[00:32:22] Расчёт: interactive; WebGPU compute; 19 мс; 15476 треуг.
+[00:32:23] Расчёт: interactive; WebGPU compute; 11 мс; 15284 треуг.
+[00:32:23] Расчёт: preview; WebGPU compute; 98 мс; 15348 треуг.
+[00:32:25] Расчёт: interactive; WebGPU compute; 9 мс; 15336 треуг.
+[00:32:25] Расчёт: interactive; WebGPU compute; 16 мс; 15244 треуг.
+[00:32:25] Расчёт: interactive; WebGPU compute; 17 мс; 15176 треуг.
+[00:32:25] Расчёт: interactive; WebGPU compute; 12 мс; 15144 треуг.
+[00:32:26] Расчёт: interactive; WebGPU compute; 8 мс; 15000 треуг.
+[00:32:26] Расчёт: interactive; WebGPU compute; 7 мс; 14976 треуг.
+[00:32:26] Расчёт: interactive; WebGPU compute; 22 мс; 14944 треуг.
+[00:32:26] Расчёт: interactive; WebGPU compute; 11 мс; 14952 треуг.
+[00:32:26] Расчёт: interactive; WebGPU compute; 15 мс; 14948 треуг.
+[00:32:26] Расчёт: interactive; WebGPU compute; 12 мс; 14936 треуг.
+[00:32:27] Расчёт: interactive; WebGPU compute; 13 мс; 14916 треуг.
+[00:32:27] Расчёт: interactive; WebGPU compute; 13 мс; 15328 треуг.
+[00:32:27] Расчёт: interactive; WebGPU compute; 8 мс; 15384 треуг.
+[00:32:27] Расчёт: interactive; WebGPU compute; 12 мс; 15712 треуг.
+[00:32:28] Расчёт: interactive; WebGPU compute; 20 мс; 15880 треуг.
+[00:32:28] Расчёт: interactive; WebGPU compute; 13 мс; 16048 треуг.
+[00:32:28] Расчёт: interactive; WebGPU compute; 18 мс; 15264 треуг.
+[00:32:28] Расчёт: interactive; WebGPU compute; 14 мс; 15276 треуг.
+[00:32:28] Расчёт: interactive; WebGPU compute; 14 мс; 14984 треуг.
+[00:32:28] Расчёт: interactive; WebGPU compute; 8 мс; 15008 треуг.
+[00:32:28] Расчёт: interactive; WebGPU compute; 10 мс; 14928 треуг.
+[00:32:29] Расчёт: interactive; WebGPU compute; 12 мс; 15012 треуг.
+[00:32:29] Расчёт: interactive; WebGPU compute; 11 мс; 14936 треуг.
+[00:32:29] Расчёт: interactive; WebGPU compute; 12 мс; 14920 треуг.
+[00:32:29] Расчёт: interactive; WebGPU compute; 13 мс; 16008 треуг.
+[00:32:29] Расчёт: interactive; WebGPU compute; 9 мс; 16012 треуг.
+[00:32:29] Расчёт: interactive; WebGPU compute; 11 мс; 16008 треуг.
+[00:32:30] Расчёт: interactive; WebGPU compute; 11 мс; 15828 треуг.
+[00:32:30] Расчёт: interactive; WebGPU compute; 11 мс; 15452 треуг.
+[00:32:30] Расчёт: interactive; WebGPU compute; 15 мс; 15352 треуг.
+[00:32:30] Расчёт: interactive; WebGPU compute; 14 мс; 15388 треуг.
+[00:32:30] Расчёт: interactive; WebGPU compute; 13 мс; 15388 треуг.
+[00:32:31] Расчёт: interactive; WebGPU compute; 12 мс; 14980 треуг.
+[00:32:31] Расчёт: interactive; WebGPU compute; 13 мс; 14952 треуг.
+[00:32:31] Расчёт: interactive; WebGPU compute; 11 мс; 14820 треуг.
+[00:32:31] Расчёт: interactive; WebGPU compute; 12 мс; 14820 треуг.
+[00:32:31] Расчёт: interactive; WebGPU compute; 12 мс; 15148 треуг.
+[00:32:32] Расчёт: interactive; WebGPU compute; 14 мс; 15256 треуг.
+[00:32:32] Расчёт: interactive; WebGPU compute; 17 мс; 15176 треуг.
+[00:32:32] Расчёт: interactive; WebGPU compute; 11 мс; 15204 треуг.
+[00:32:32] Расчёт: interactive; WebGPU compute; 11 мс; 15192 треуг.
+[00:32:32] Расчёт: interactive; WebGPU compute; 11 мс; 15212 треуг.
+[00:32:32] Расчёт: interactive; WebGPU compute; 12 мс; 15244 треуг.
+[00:32:32] Расчёт: interactive; WebGPU compute; 12 мс; 15372 треуг.
+[00:32:32] Расчёт: interactive; WebGPU compute; 14 мс; 15364 треуг.
+[00:32:32] Расчёт: interactive; WebGPU compute; 12 мс; 15396 треуг.
+[00:32:32] Расчёт: interactive; WebGPU compute; 13 мс; 15620 треуг.
+[00:32:32] Расчёт: interactive; WebGPU compute; 11 мс; 15640 треуг.
+[00:32:33] Расчёт: interactive; WebGPU compute; 15 мс; 15692 треуг.
+[00:32:33] Расчёт: interactive; WebGPU compute; 12 мс; 15704 треуг.
+[00:32:33] Расчёт: interactive; WebGPU compute; 13 мс; 15684 треуг.
+[00:32:33] Расчёт: interactive; WebGPU compute; 15 мс; 15612 треуг.
+[00:32:33] Расчёт: interactive; WebGPU compute; 11 мс; 15652 треуг.
+[00:32:33] Расчёт: interactive; WebGPU compute; 12 мс; 15608 треуг.
+[00:32:33] Расчёт: interactive; WebGPU compute; 11 мс; 15576 треуг.
+[00:32:34] Расчёт: preview; WebGPU compute; 83 мс; 15590 треуг.
+[00:32:36] Расчёт: interactive; WebGPU compute; 16 мс; 15576 треуг.
+[00:32:36] Расчёт: interactive; WebGPU compute; 20 мс; 15412 треуг.
+[00:32:36] Расчёт: interactive; WebGPU compute; 23 мс; 15284 треуг.
+[00:32:36] Расчёт: interactive; WebGPU compute; 15 мс; 15292 треуг.
+[00:32:36] Расчёт: interactive; WebGPU compute; 17 мс; 15308 треуг.
+[00:32:36] Расчёт: interactive; WebGPU compute; 17 мс; 15320 треуг.
+[00:32:36] Расчёт: interactive; WebGPU compute; 21 мс; 15648 треуг.
+[00:32:36] Расчёт: interactive; WebGPU compute; 22 мс; 15784 треуг.
+[00:32:37] Расчёт: interactive; WebGPU compute; 20 мс; 15820 треуг.
+[00:32:37] Расчёт: interactive; WebGPU compute; 20 мс; 15800 треуг.
+[00:32:37] Расчёт: interactive; WebGPU compute; 28 мс; 15128 треуг.
+[00:32:37] Расчёт: interactive; WebGPU compute; 20 мс; 15120 треуг.
+[00:32:37] Расчёт: interactive; WebGPU compute; 22 мс; 15164 треуг.
+[00:32:38] Расчёт: interactive; WebGPU compute; 20 мс; 15392 треуг.
+[00:32:38] Расчёт: preview; WebGPU compute; 78 мс; 15294 треуг.
+[00:32:40] Параметр: resolution: 80
+[00:32:40] Параметр: resolution: 88
+[00:32:40] Параметр: resolution: 96
+[00:32:40] Параметр: resolution: 104
+[00:32:40] Параметр: resolution: 112
+[00:32:40] Параметр: resolution: 120
+[00:32:41] Параметр: resolution: 128
+[00:32:41] Параметр: resolution: 136
+[00:32:41] Параметр: resolution: 144
+[00:32:41] Параметр: resolution: 152
+[00:32:41] Параметр: resolution: 160
+[00:32:41] Параметр: resolution: 168
+[00:32:41] Параметр: resolution: 176
+[00:32:41] Параметр: resolution: 184
+[00:32:41] Параметр: resolution: 192
+[00:32:41] Параметр: resolution: 200
+[00:32:41] Параметр: resolution: 192
+[00:32:41] Расчёт: preview; WebGPU compute; 500 мс; 120422 треуг.
+[00:32:42] Расчёт: preview; WebGPU compute; 406 мс; 112068 треуг.
+[00:32:43] Расчёт: interactive; WebGPU compute; 39 мс; 112056 треуг.
+[00:32:43] Расчёт: interactive; WebGPU compute; 51 мс; 112888 треуг.
+[00:32:43] Расчёт: interactive; WebGPU compute; 48 мс; 116052 треуг.
+[00:32:44] Расчёт: interactive; WebGPU compute; 45 мс; 116288 треуг.
+[00:32:44] Расчёт: interactive; WebGPU compute; 51 мс; 114032 треуг.
+[00:32:44] Расчёт: interactive; WebGPU compute; 42 мс; 109712 треуг.
+[00:32:44] Расчёт: interactive; WebGPU compute; 37 мс; 109776 треуг.
+[00:32:44] Расчёт: interactive; WebGPU compute; 45 мс; 107524 треуг.
+[00:32:44] Расчёт: interactive; WebGPU compute; 25 мс; 106600 треуг.
+[00:32:44] Расчёт: interactive; WebGPU compute; 25 мс; 107708 треуг.
+[00:32:45] Расчёт: interactive; WebGPU compute; 29 мс; 108764 треуг.
+[00:32:45] Расчёт: interactive; WebGPU compute; 30 мс; 108788 треуг.
+[00:32:45] Расчёт: interactive; WebGPU compute; 30 мс; 110144 треуг.
+[00:32:45] Расчёт: interactive; WebGPU compute; 27 мс; 109900 треуг.
+[00:32:46] Расчёт: interactive; WebGPU compute; 27 мс; 108036 треуг.
+[00:32:46] Расчёт: interactive; WebGPU compute; 27 мс; 108156 треуг.
+[00:32:46] Расчёт: interactive; WebGPU compute; 27 мс; 110172 треуг.
+[00:32:46] Расчёт: interactive; WebGPU compute; 31 мс; 110768 треуг.
+[00:32:47] Расчёт: interactive; WebGPU compute; 33 мс; 112636 треуг.
+[00:32:47] Расчёт: interactive; WebGPU compute; 24 мс; 112788 треуг.
+[00:32:47] Расчёт: interactive; WebGPU compute; 24 мс; 112940 треуг.
+[00:32:47] Расчёт: interactive; WebGPU compute; 31 мс; 105384 треуг.
+[00:32:47] Расчёт: interactive; WebGPU compute; 34 мс; 106120 треуг.
+[00:32:48] Расчёт: interactive; WebGPU compute; 32 мс; 105944 треуг.
+[00:32:48] Расчёт: interactive; WebGPU compute; 32 мс; 104440 треуг.
+[00:32:48] Расчёт: interactive; WebGPU compute; 37 мс; 103616 треуг.
+[00:32:48] Расчёт: interactive; WebGPU compute; 38 мс; 103964 треуг.
+[00:32:48] Расчёт: interactive; WebGPU compute; 37 мс; 104180 треуг.
+[00:32:48] Расчёт: interactive; WebGPU compute; 39 мс; 105832 треуг.
+[00:32:49] Расчёт: interactive; WebGPU compute; 35 мс; 105040 треуг.
+[00:32:49] Расчёт: interactive; WebGPU compute; 35 мс; 105204 треуг.
+[00:32:50] Расчёт: interactive; WebGPU compute; 42 мс; 111036 треуг.
+[00:32:50] Расчёт: interactive; WebGPU compute; 37 мс; 111132 треуг.
+[00:32:50] Расчёт: interactive; WebGPU compute; 35 мс; 110916 треуг.
+[00:32:50] Расчёт: interactive; WebGPU compute; 30 мс; 110628 треуг.
+[00:32:50] Расчёт: interactive; WebGPU compute; 30 мс; 112516 треуг.
+[00:32:50] Расчёт: interactive; WebGPU compute; 25 мс; 113792 треуг.
+[00:32:51] Расчёт: interactive; WebGPU compute; 176 мс; 111768 треуг.
+[00:32:51] Расчёт: interactive; WebGPU compute; 28 мс; 111256 треуг.
+[00:32:51] Расчёт: interactive; WebGPU compute; 25 мс; 110172 треуг.
+[00:32:51] Расчёт: interactive; WebGPU compute; 28 мс; 109332 треуг.
+[00:32:52] Расчёт: preview; WebGPU compute; 365 мс; 109772 треуг.
+[00:32:53] Параметр: resolution: 200
+[00:32:53] Параметр: resolution: 208
+[00:32:53] Параметр: resolution: 216
+[00:32:53] Параметр: resolution: 224
+[00:32:53] Параметр: resolution: 232
+[00:32:53] Параметр: resolution: 240
+[00:32:53] Параметр: resolution: 248
+[00:32:53] Параметр: resolution: 256
+[00:32:53] Параметр: resolution: 264
+[00:32:53] Параметр: resolution: 272
+[00:32:53] Параметр: resolution: 280
+[00:32:53] Параметр: resolution: 288
+[00:32:53] Параметр: resolution: 296
+[00:32:53] Параметр: resolution: 304
+[00:32:53] Параметр: resolution: 312
+[00:32:53] Параметр: resolution: 320
+[00:32:54] Расчёт: preview; WebGPU compute; 530 мс; 143206 треуг.
+[00:32:55] Расчёт: interactive; WebGPU compute; 47 мс; 143196 треуг.
+[00:32:55] Расчёт: interactive; WebGPU compute; 33 мс; 144628 треуг.
+[00:32:55] Расчёт: interactive; WebGPU compute; 33 мс; 144480 треуг.
+[00:32:55] Расчёт: interactive; WebGPU compute; 32 мс; 145468 треуг.
+[00:32:55] Расчёт: interactive; WebGPU compute; 31 мс; 145744 треуг.
+[00:32:55] Расчёт: interactive; WebGPU compute; 30 мс; 146740 треуг.
+[00:32:55] Расчёт: interactive; WebGPU compute; 30 мс; 146488 треуг.
+[00:32:56] Расчёт: interactive; WebGPU compute; 31 мс; 146436 треуг.
+[00:32:56] Расчёт: interactive; WebGPU compute; 34 мс; 146876 треуг.
+[00:32:56] Расчёт: interactive; WebGPU compute; 31 мс; 148372 треуг.
+[00:32:56] Расчёт: interactive; WebGPU compute; 34 мс; 149472 треуг.
+[00:32:56] Расчёт: interactive; WebGPU compute; 32 мс; 151388 треуг.
+[00:32:56] Расчёт: interactive; WebGPU compute; 32 мс; 151276 треуг.
+[00:32:56] Расчёт: interactive; WebGPU compute; 36 мс; 150520 треуг.
+[00:32:57] Расчёт: interactive; WebGPU compute; 29 мс; 146604 треуг.
+[00:32:57] Расчёт: interactive; WebGPU compute; 30 мс; 143356 треуг.
+[00:32:58] Расчёт: interactive; WebGPU compute; 31 мс; 142812 треуг.
+[00:32:58] Расчёт: interactive; WebGPU compute; 35 мс; 142696 треуг.
+[00:32:58] Расчёт: interactive; WebGPU compute; 31 мс; 142108 треуг.
+[00:32:58] Расчёт: interactive; WebGPU compute; 32 мс; 142100 треуг.
+[00:32:58] Расчёт: interactive; WebGPU compute; 30 мс; 144992 треуг.
+[00:32:59] Расчёт: interactive; WebGPU compute; 37 мс; 146472 треуг.
+[00:32:59] Расчёт: interactive; WebGPU compute; 36 мс; 146612 треуг.
+[00:32:59] Расчёт: interactive; WebGPU compute; 39 мс; 146820 треуг.
+[00:32:59] Расчёт: interactive; WebGPU compute; 44 мс; 146612 треуг.
+[00:32:59] Расчёт: interactive; WebGPU compute; 39 мс; 145840 треуг.
+[00:33:00] Расчёт: preview; WebGPU compute; 484 мс; 145728 треуг.
+[00:33:05] Параметр: microPattern: "voronoi"
+[00:33:06] Расчёт: preview; WebGPU compute; 867 мс; 174130 треуг.
+[00:33:14] Расчёт: interactive; WebGPU compute; 94 мс; 164496 треуг.
+[00:33:14] Расчёт: interactive; WebGPU compute; 90 мс; 167800 треуг.
+[00:33:15] Расчёт: interactive; WebGPU compute; 84 мс; 166736 треуг.
+[00:33:15] Расчёт: interactive; WebGPU compute; 89 мс; 169780 треуг.
+[00:33:15] Расчёт: interactive; WebGPU compute; 93 мс; 169752 треуг.
+[00:33:24] Расчёт: interactive; WebGPU compute; 143 мс; 163920 треуг.
+[00:33:25] Расчёт: interactive; WebGPU compute; 117 мс; 169328 треуг.
+[00:33:26] Расчёт: interactive; WebGPU compute; 93 мс; 168864 треуг.
+[00:33:26] Расчёт: interactive; WebGPU compute; 94 мс; 168848 треуг.
+[00:33:27] Расчёт: interactive; WebGPU compute; 89 мс; 153256 треуг.
+[00:33:27] Расчёт: interactive; WebGPU compute; 84 мс; 153080 треуг.
+[00:33:28] Расчёт: interactive; WebGPU compute; 96 мс; 154692 треуг.
+[00:33:28] Расчёт: interactive; WebGPU compute; 89 мс; 159784 треуг.
+[00:33:28] Расчёт: interactive; WebGPU compute; 95 мс; 170092 треуг.
+[00:33:28] Расчёт: interactive; WebGPU compute; 88 мс; 166292 треуг.
+[00:33:29] Расчёт: interactive; WebGPU compute; 87 мс; 164928 треуг.
+[00:33:29] Расчёт: interactive; WebGPU compute; 90 мс; 161164 треуг.
+[00:33:30] Расчёт: interactive; WebGPU compute; 94 мс; 159464 треуг.
+[00:33:30] Расчёт: interactive; WebGPU compute; 99 мс; 159832 треуг.
+[00:33:30] Расчёт: interactive; WebGPU compute; 87 мс; 162040 треуг.
+[00:33:31] Расчёт: preview; WebGPU compute; 851 мс; 179392 треуг.
+[00:33:36] Расчёт: interactive; WebGPU compute; 162 мс; 161488 треуг.
+[00:33:36] Расчёт: interactive; WebGPU compute; 113 мс; 162420 треуг.
+[00:33:36] Расчёт: interactive; WebGPU compute; 91 мс; 164612 треуг.
+[00:33:37] Расчёт: interactive; WebGPU compute; 96 мс; 163576 треуг.
+[00:33:37] Расчёт: interactive; WebGPU compute; 86 мс; 163396 треуг.
+[00:33:38] Расчёт: interactive; WebGPU compute; 93 мс; 170476 треуг.
+[00:33:38] Расчёт: interactive; WebGPU compute; 96 мс; 171208 треуг.
+[00:33:38] Расчёт: interactive; WebGPU compute; 102 мс; 172344 треуг.
+[00:33:39] Расчёт: interactive; WebGPU compute; 79 мс; 152844 треуг.
+[00:33:39] Расчёт: interactive; WebGPU compute; 80 мс; 152836 треуг.
+[00:33:40] Расчёт: interactive; WebGPU compute; 96 мс; 166444 треуг.
+[00:33:40] Расчёт: interactive; WebGPU compute; 92 мс; 165228 треуг.
+[00:33:40] Расчёт: interactive; WebGPU compute; 91 мс; 164040 треуг.
+[00:33:40] Расчёт: interactive; WebGPU compute; 82 мс; 163128 треуг.
+[00:33:41] Расчёт: interactive; WebGPU compute; 99 мс; 160956 треуг.
+[00:33:41] Расчёт: interactive; WebGPU compute; 83 мс; 161588 треуг.
+[00:33:42] Расчёт: interactive; WebGPU compute; 85 мс; 162108 треуг.
+[00:33:42] Расчёт: interactive; WebGPU compute; 94 мс; 165616 треуг.
+[00:33:43] Расчёт: interactive; WebGPU compute; 86 мс; 166776 треуг.
+[00:33:43] Расчёт: interactive; WebGPU compute; 88 мс; 165248 треуг.
+[00:33:44] Расчёт: interactive; WebGPU compute; 88 мс; 164440 треуг.
+[00:33:45] Расчёт: preview; WebGPU compute; 829 мс; 182914 треуг.
+[00:34:29] Оптимизация: сброс изменений ИИ
+[00:34:48] Расчёт: preview; WebGPU compute; 800 мс; 181986 треуг.
+[00:34:50] Расчёт: preview; WebGPU compute; 781 мс; 182120 треуг.
+[00:34:50] Расчёт: preview; WebGPU compute; 743 мс; 182120 треуг.
+[00:34:52] Расчёт: preview; WebGPU compute; 799 мс; 182120 треуг.
+[00:34:55] Копирование: Опора 3 копия
+[00:34:55] Расчёт: interactive; WebGPU compute; 161 мс; 163904 треуг.
+[00:34:56] Расчёт: interactive; WebGPU compute; 117 мс; 192820 треуг.
+[00:35:06] Расчёт: interactive; WebGPU compute; 85 мс; 179172 треуг.
+[00:35:07] Расчёт: interactive; WebGPU compute; 110 мс; 193484 треуг.
+[00:35:07] Расчёт: interactive; WebGPU compute; 113 мс; 192764 треуг.
+[00:35:08] Расчёт: interactive; WebGPU compute; 113 мс; 193240 треуг.
+[00:35:08] Расчёт: interactive; WebGPU compute; 121 мс; 193176 треуг.
+[00:35:10] Расчёт: interactive; WebGPU compute; 150 мс; 194960 треуг.
+[00:35:12] Расчёт: preview; WebGPU compute; 893 мс; 201218 треуг.
+[00:35:13] Расчёт: interactive; WebGPU compute; 109 мс; 188164 треуг.
+[00:35:13] Расчёт: interactive; WebGPU compute; 115 мс; 187640 треуг.
+[00:35:13] Расчёт: interactive; WebGPU compute; 115 мс; 187784 треуг.
+[00:35:14] Расчёт: interactive; WebGPU compute; 122 мс; 187772 треуг.
+[00:35:15] Расчёт: preview; WebGPU compute; 861 мс; 194974 треуг.
