@@ -1,0 +1,170 @@
+GD FORGE 5.0 | Diagnostic log
+Model: C_Bracket.stl
+Dimensions: 60 x 48 x 120 mm
+Material: alsi10mg
+Features: 12
+Settings: {"fraction":0.065,"minRadius":0.06666666666666667,"blend":0.15,"branches":3,"frameStyle":"balanced","adapt":true,"envelope":true,"resolution":320,"projection":true,"clearance":0.05,"force":1000,"direction":[0,0,-1],"elasticModulus":70000,"poisson":0.33,"yieldStrength":230,"preferGPU":true,"allowSoftwareGPU":false,"symmetry":[true,false,false],"loadSymmetry":[false,false,false],"density":2670,"damping":0.02,"safetyTarget":2,"memberScale":{},"microPattern":"solid","microDensity":0.45,"microStrands":6,"microTwist":1,"microSymmetric":true,"microSeed":1,"branchProfile":0,"branchAspect":0.6,"deflectionTarget":0,"loadBuildup":0.12,"supportBuildup":0,"bossBlend":0.03,"bossFlare":0.7,"bossFlareLength":2,"noBossWrap":true,"manualPaths":false,"femPolicy":"cpu"}
+Result: {"quality":"preview","backend":"WebGPU compute","backends":{"graph":"CPU","field":"WebGPU","mesh":"WebGPU","fem":"CPU","domain":"CPU","projection":"WebGPU","analysis":"WebGPU"},"fem":{"backend":"CPU Cholesky","rhs":0,"rounds":0,"iterations":0,"residual":4.902923117423889e-13,"ms":0,"warm":false},"resolution":320,"timings":{"route":27.599999964237213,"fem":58.5,"domain":0,"graph":86.09999996423721,"field":1550.5,"mesh":288.10000002384186,"total":1924.699999988079},"mesh":{"triangles":297984,"boundaryEdges":0,"components":1},"retopo":null,"graph":{"nodes":115,"edges":245},"solver":{"maxStress":133.20272115376463,"displacementMm":0.06965149969278216,"frequency":289.8590499455223,"cases":[{"name":"Статика","maxStress":133.20272115376463,"displacementMm":0.06965149969278216}],"buckling":5.66212688897944},"design":{"score":26,"safety":0.5746806737237699,"massRatio":0.5716583493592984},"warnings":["Контакты моделируются как упругие соединения без проскальзывания и раскрытия. Это приближённая проверка, не объёмный расчёт контакта."]}
+--- Actions ---
+[11:20:24] Модель: C_Bracket.stl: 60.0 × 48.0 × 120.0 мм
+[11:20:25] Расчёт: preview; сетка 112; sdf; граф CPU; FEM CPU; 815.30 мс; 32394 треуг.; невязка 6.51e-13
+[11:20:45] Параметр: femPolicy: "auto"
+[11:20:45] Расчёт: preview; сетка 112; sdf; граф cache; FEM CPU; 297.90 мс; 32394 треуг.; невязка 6.51e-13
+[11:20:46] Параметр: resolution: 120
+[11:20:46] Параметр: resolution: 128
+[11:20:46] Параметр: resolution: 136
+[11:20:46] Параметр: resolution: 144
+[11:20:46] Параметр: resolution: 152
+[11:20:46] Параметр: resolution: 168
+[11:20:46] Параметр: resolution: 176
+[11:20:46] Параметр: resolution: 192
+[11:20:46] Параметр: resolution: 200
+[11:20:46] Параметр: resolution: 216
+[11:20:46] Расчёт: interactive; сетка 112; sdf; граф cache; FEM deferred; 231.50 мс; 32396 треуг.; невязка 0.00e+0
+[11:20:46] Параметр: resolution: 240
+[11:20:46] Параметр: resolution: 296
+[11:20:46] Параметр: resolution: 304
+[11:20:46] Параметр: resolution: 320
+[11:20:46] Расчёт: interactive; сетка 216; sdf; граф cache; FEM deferred; 91.80 мс; 120876 треуг.; невязка 0.00e+0
+[11:20:47] Расчёт: interactive; сетка 304; sdf; граф cache; FEM deferred; 96.10 мс; 238516 треуг.; невязка 0.00e+0
+[11:20:47] Расчёт: interactive; сетка 320; sdf; граф cache; FEM deferred; 94.50 мс; 265156 треуг.; невязка 0.00e+0
+[11:20:49] Расчёт: preview; сетка 320; sdf; граф cache; FEM CPU; 1834.10 мс; 265160 треуг.; невязка 6.51e-13
+[11:20:51] Расчёт: interactive; сетка 320; sdf; граф cache; FEM deferred; 297.00 мс; 265156 треуг.; невязка 0.00e+0
+[11:20:51] Расчёт: interactive; сетка 320; sdf; граф CPU; FEM deferred; 113.50 мс; 277320 треуг.; невязка 0.00e+0
+[11:20:51] Расчёт: interactive; сетка 320; sdf; граф CPU; FEM deferred; 109.00 мс; 281396 треуг.; невязка 0.00e+0
+[11:20:51] Расчёт: interactive; сетка 320; sdf; граф CPU; FEM deferred; 100.10 мс; 284404 треуг.; невязка 0.00e+0
+[11:20:51] Расчёт: interactive; сетка 320; sdf; граф CPU; FEM deferred; 84.30 мс; 285068 треуг.; невязка 0.00e+0
+[11:20:51] Расчёт: interactive; сетка 320; sdf; граф CPU; FEM deferred; 86.30 мс; 287072 треуг.; невязка 0.00e+0
+[11:20:51] Расчёт: interactive; сетка 320; sdf; граф CPU; FEM deferred; 85.10 мс; 288484 треуг.; невязка 0.00e+0
+[11:20:52] Расчёт: interactive; сетка 320; sdf; граф CPU; FEM deferred; 91.50 мс; 288660 треуг.; невязка 0.00e+0
+[11:20:52] Расчёт: interactive; сетка 320; sdf; граф CPU; FEM deferred; 108.80 мс; 289304 треуг.; невязка 0.00e+0
+[11:20:52] Расчёт: interactive; сетка 320; sdf; граф CPU; FEM deferred; 104.60 мс; 291540 треуг.; невязка 0.00e+0
+[11:20:52] Расчёт: interactive; сетка 320; sdf; граф CPU; FEM deferred; 85.60 мс; 279740 треуг.; невязка 0.00e+0
+[11:20:52] Расчёт: interactive; сетка 320; sdf; граф CPU; FEM deferred; 82.70 мс; 274632 треуг.; невязка 0.00e+0
+[11:20:52] Расчёт: interactive; сетка 320; sdf; граф CPU; FEM deferred; 78.20 мс; 274768 треуг.; невязка 0.00e+0
+[11:20:52] Расчёт: interactive; сетка 320; sdf; граф CPU; FEM deferred; 88.30 мс; 275860 треуг.; невязка 0.00e+0
+[11:20:52] Расчёт: interactive; сетка 320; sdf; граф CPU; FEM deferred; 107.60 мс; 282172 треуг.; невязка 0.00e+0
+[11:20:52] Расчёт: interactive; сетка 320; sdf; граф CPU; FEM deferred; 236.40 мс; 273228 треуг.; невязка 0.00e+0
+[11:20:53] Расчёт: interactive; сетка 320; sdf; граф CPU; FEM deferred; 295.40 мс; 273544 треуг.; невязка 0.00e+0
+[11:20:53] Расчёт: interactive; сетка 320; sdf; граф CPU; FEM deferred; 117.70 мс; 269784 треуг.; невязка 0.00e+0
+[11:20:53] Расчёт: interactive; сетка 320; sdf; граф CPU; FEM deferred; 140.50 мс; 274772 треуг.; невязка 0.00e+0
+[11:20:53] Расчёт: interactive; сетка 320; sdf; граф CPU; FEM deferred; 88.10 мс; 271664 треуг.; невязка 0.00e+0
+[11:20:53] Расчёт: interactive; сетка 320; sdf; граф CPU; FEM deferred; 76.40 мс; 270724 треуг.; невязка 0.00e+0
+[11:20:53] Расчёт: interactive; сетка 320; sdf; граф CPU; FEM deferred; 75.00 мс; 278036 треуг.; невязка 0.00e+0
+[11:20:53] Расчёт: interactive; сетка 320; sdf; граф CPU; FEM deferred; 80.50 мс; 276172 треуг.; невязка 0.00e+0
+[11:20:53] Расчёт: interactive; сетка 320; sdf; граф CPU; FEM deferred; 121.80 мс; 285848 треуг.; невязка 0.00e+0
+[11:20:54] Расчёт: interactive; сетка 320; sdf; граф CPU; FEM deferred; 111.50 мс; 281960 треуг.; невязка 0.00e+0
+[11:20:54] Расчёт: interactive; сетка 320; sdf; граф CPU; FEM deferred; 92.80 мс; 279540 треуг.; невязка 0.00e+0
+[11:20:54] Расчёт: interactive; сетка 320; sdf; граф CPU; FEM deferred; 104.50 мс; 278756 треуг.; невязка 0.00e+0
+[11:20:54] Расчёт: interactive; сетка 320; sdf; граф CPU; FEM deferred; 144.70 мс; 276792 треуг.; невязка 0.00e+0
+[11:20:54] Расчёт: interactive; сетка 320; sdf; граф CPU; FEM deferred; 98.90 мс; 275272 треуг.; невязка 0.00e+0
+[11:20:54] Расчёт: interactive; сетка 320; sdf; граф CPU; FEM deferred; 111.00 мс; 273812 треуг.; невязка 0.00e+0
+[11:20:54] Расчёт: interactive; сетка 320; sdf; граф CPU; FEM deferred; 127.60 мс; 272496 треуг.; невязка 0.00e+0
+[11:20:54] Расчёт: interactive; сетка 320; sdf; граф CPU; FEM deferred; 97.20 мс; 275832 треуг.; невязка 0.00e+0
+[11:20:55] Расчёт: interactive; сетка 320; sdf; граф CPU; FEM deferred; 113.20 мс; 278276 треуг.; невязка 0.00e+0
+[11:20:55] Расчёт: interactive; сетка 320; sdf; граф CPU; FEM deferred; 160.60 мс; 280608 треуг.; невязка 0.00e+0
+[11:20:55] Расчёт: interactive; сетка 320; sdf; граф CPU; FEM deferred; 95.30 мс; 279520 треуг.; невязка 0.00e+0
+[11:20:57] Расчёт: preview; сетка 320; sdf; граф cache; FEM CPU; 1924.90 мс; 279514 треуг.; невязка 3.08e-13
+[11:20:59] Расчёт: interactive; сетка 320; sdf; граф cache; FEM CPU; 331.80 мс; 279520 треуг.; невязка 3.08e-13
+[11:20:59] Расчёт: interactive; сетка 320; sdf; граф CPU; FEM CPU; 260.70 мс; 275964 треуг.; невязка 2.05e-13
+[11:20:59] Расчёт: interactive; сетка 320; sdf; граф CPU; FEM CPU; 281.10 мс; 270976 треуг.; невязка 2.69e-15
+[11:20:59] Расчёт: interactive; сетка 320; sdf; граф CPU; FEM CPU; 263.20 мс; 271952 треуг.; невязка 2.27e-15
+[11:21:00] Расчёт: interactive; сетка 320; sdf; граф CPU; FEM CPU; 263.20 мс; 273588 треуг.; невязка 2.42e-15
+[11:21:00] Расчёт: interactive; сетка 320; sdf; граф CPU; FEM CPU; 264.80 мс; 289220 треуг.; невязка 2.44e-13
+[11:21:00] Расчёт: interactive; сетка 320; transport; граф WebGPU; FEM CPU; 474.70 мс; 279514 треуг.; невязка 4.71e-13
+[11:21:01] Расчёт: interactive; сетка 320; transport; граф WebGPU; FEM CPU; 131.60 мс; 279514 треуг.; невязка 5.88e-13
+[11:21:01] Расчёт: interactive; сетка 320; transport; граф WebGPU; FEM CPU; 88.40 мс; 279514 треуг.; невязка 5.50e-13
+[11:21:01] Расчёт: interactive; сетка 320; transport; граф WebGPU; FEM CPU; 90.40 мс; 279514 треуг.; невязка 2.87e-13
+[11:21:01] Расчёт: interactive; сетка 320; transport; граф WebGPU; FEM CPU; 93.50 мс; 279514 треуг.; невязка 5.15e-13
+[11:21:01] Расчёт: interactive; сетка 320; transport; граф WebGPU; FEM CPU; 88.80 мс; 279514 треуг.; невязка 4.51e-13
+[11:21:01] Расчёт: interactive; сетка 320; transport; граф WebGPU; FEM CPU; 64.20 мс; 279514 треуг.; невязка 4.62e-13
+[11:21:01] Расчёт: interactive; сетка 320; transport; граф WebGPU; FEM CPU; 105.70 мс; 279514 треуг.; невязка 2.90e-13
+[11:21:01] Расчёт: interactive; сетка 320; transport; граф WebGPU; FEM CPU; 116.90 мс; 279514 треуг.; невязка 5.15e-13
+[11:21:01] Расчёт: interactive; сетка 320; transport; граф WebGPU; FEM CPU; 79.60 мс; 279514 треуг.; невязка 4.36e-13
+[11:21:01] Расчёт: interactive; сетка 320; transport; граф WebGPU; FEM CPU; 78.80 мс; 279514 треуг.; невязка 4.81e-13
+[11:21:02] Расчёт: interactive; сетка 320; transport; граф WebGPU; FEM CPU; 146.30 мс; 279514 треуг.; невязка 4.08e-13
+[11:21:02] Расчёт: interactive; сетка 320; transport; граф WebGPU; FEM CPU; 101.50 мс; 279514 треуг.; невязка 6.88e-13
+[11:21:02] Расчёт: interactive; сетка 320; transport; граф WebGPU; FEM CPU; 81.50 мс; 279514 треуг.; невязка 4.15e-13
+[11:21:02] Расчёт: interactive; сетка 320; transport; граф WebGPU; FEM CPU; 99.30 мс; 279514 треуг.; невязка 4.32e-13
+[11:21:02] Расчёт: interactive; сетка 320; transport; граф WebGPU; FEM CPU; 92.20 мс; 279514 треуг.; невязка 3.81e-13
+[11:21:02] Расчёт: interactive; сетка 320; transport; граф WebGPU; FEM CPU; 126.30 мс; 279514 треуг.; невязка 6.66e-13
+[11:21:02] Расчёт: interactive; сетка 320; transport; граф WebGPU; FEM CPU; 87.50 мс; 279514 треуг.; невязка 8.74e-13
+[11:21:03] Расчёт: interactive; сетка 320; transport; граф WebGPU; FEM CPU; 145.80 мс; 279514 треуг.; невязка 6.06e-13
+[11:21:03] Расчёт: interactive; сетка 320; transport; граф WebGPU; FEM CPU; 96.50 мс; 279514 треуг.; невязка 2.89e-13
+[11:21:03] Расчёт: interactive; сетка 320; transport; граф WebGPU; FEM CPU; 112.40 мс; 279514 треуг.; невязка 4.82e-13
+[11:21:03] Расчёт: interactive; сетка 320; transport; граф WebGPU; FEM CPU; 79.50 мс; 279514 треуг.; невязка 3.32e-13
+[11:21:03] Расчёт: interactive; сетка 320; transport; граф WebGPU; FEM CPU; 81.80 мс; 279514 треуг.; невязка 4.33e-13
+[11:21:03] Расчёт: interactive; сетка 320; transport; граф WebGPU; FEM CPU; 74.20 мс; 279514 треуг.; невязка 3.44e-13
+[11:21:03] Расчёт: interactive; сетка 320; transport; граф WebGPU; FEM CPU; 74.70 мс; 279514 треуг.; невязка 3.35e-13
+[11:21:03] Расчёт: interactive; сетка 320; transport; граф WebGPU; FEM CPU; 61.30 мс; 279514 треуг.; невязка 4.22e-13
+[11:21:03] Расчёт: interactive; сетка 320; transport; граф WebGPU; FEM CPU; 108.10 мс; 279514 треуг.; невязка 5.48e-13
+[11:21:04] Расчёт: interactive; сетка 320; sdf; граф CPU; FEM CPU; 348.60 мс; 291376 треуг.; невязка 4.07e-13
+[11:21:04] Расчёт: interactive; сетка 320; sdf; граф CPU; FEM CPU; 280.30 мс; 288472 треуг.; невязка 2.83e-13
+[11:21:04] Расчёт: interactive; сетка 320; transport; граф WebGPU; FEM CPU; 96.50 мс; 279514 треуг.; невязка 6.83e-13
+[11:21:04] Расчёт: interactive; сетка 320; transport; граф WebGPU; FEM CPU; 66.00 мс; 279514 треуг.; невязка 4.22e-13
+[11:21:04] Расчёт: interactive; сетка 320; transport; граф WebGPU; FEM CPU; 64.90 мс; 279514 треуг.; невязка 5.66e-13
+[11:21:04] Расчёт: interactive; сетка 320; transport; граф WebGPU; FEM CPU; 93.50 мс; 279514 треуг.; невязка 4.12e-13
+[11:21:04] Расчёт: interactive; сетка 320; transport; граф WebGPU; FEM CPU; 130.00 мс; 279514 треуг.; невязка 6.29e-13
+[11:21:05] Расчёт: interactive; сетка 320; transport; граф WebGPU; FEM CPU; 96.10 мс; 279514 треуг.; невязка 5.29e-13
+[11:21:05] Расчёт: interactive; сетка 320; transport; граф WebGPU; FEM CPU; 96.10 мс; 279514 треуг.; невязка 5.09e-13
+[11:21:05] Расчёт: interactive; сетка 320; transport; граф WebGPU; FEM CPU; 145.30 мс; 279514 треуг.; невязка 5.40e-13
+[11:21:05] Расчёт: interactive; сетка 320; transport; граф WebGPU; FEM CPU; 94.90 мс; 279514 треуг.; невязка 4.28e-13
+[11:21:05] Расчёт: interactive; сетка 320; transport; граф WebGPU; FEM CPU; 116.70 мс; 279514 треуг.; невязка 5.21e-13
+[11:21:05] Расчёт: interactive; сетка 320; transport; граф WebGPU; FEM CPU; 85.50 мс; 279514 треуг.; невязка 3.48e-13
+[11:21:05] Расчёт: interactive; сетка 320; transport; граф WebGPU; FEM CPU; 73.70 мс; 279514 треуг.; невязка 6.90e-13
+[11:21:05] Расчёт: interactive; сетка 320; transport; граф WebGPU; FEM CPU; 120.30 мс; 279514 треуг.; невязка 4.87e-13
+[11:21:06] Расчёт: interactive; сетка 320; transport; граф WebGPU; FEM CPU; 176.60 мс; 279514 треуг.; невязка 5.60e-13
+[11:21:06] Расчёт: interactive; сетка 320; transport; граф WebGPU; FEM CPU; 129.50 мс; 279514 треуг.; невязка 3.47e-13
+[11:21:06] Расчёт: interactive; сетка 320; transport; граф WebGPU; FEM CPU; 89.90 мс; 279514 треуг.; невязка 4.48e-13
+[11:21:06] Расчёт: interactive; сетка 320; transport; граф WebGPU; FEM CPU; 77.90 мс; 279514 треуг.; невязка 4.91e-13
+[11:21:06] Расчёт: interactive; сетка 320; transport; граф WebGPU; FEM CPU; 86.00 мс; 279514 треуг.; невязка 5.05e-13
+[11:21:06] Расчёт: interactive; сетка 320; transport; граф WebGPU; FEM CPU; 70.20 мс; 279514 треуг.; невязка 2.79e-13
+[11:21:06] Расчёт: interactive; сетка 320; transport; граф WebGPU; FEM CPU; 71.70 мс; 279514 треуг.; невязка 4.52e-13
+[11:21:06] Расчёт: interactive; сетка 320; transport; граф WebGPU; FEM CPU; 74.20 мс; 279514 треуг.; невязка 8.56e-13
+[11:21:06] Расчёт: interactive; сетка 320; transport; граф WebGPU; FEM CPU; 35.20 мс; 279514 треуг.; невязка 9.07e-13
+[11:21:06] Расчёт: interactive; сетка 320; transport; граф WebGPU; FEM CPU; 68.10 мс; 279514 треуг.; невязка 4.57e-13
+[11:21:07] Расчёт: interactive; сетка 320; transport; граф WebGPU; FEM CPU; 85.20 мс; 279514 треуг.; невязка 6.66e-13
+[11:21:07] Расчёт: interactive; сетка 320; transport; граф WebGPU; FEM CPU; 71.10 мс; 279514 треуг.; невязка 4.68e-13
+[11:21:07] Расчёт: interactive; сетка 320; transport; граф WebGPU; FEM CPU; 60.10 мс; 279514 треуг.; невязка 2.87e-13
+[11:21:07] Расчёт: interactive; сетка 320; transport; граф WebGPU; FEM CPU; 89.50 мс; 279514 треуг.; невязка 3.52e-13
+[11:21:07] Расчёт: interactive; сетка 320; transport; граф WebGPU; FEM CPU; 34.80 мс; 279514 треуг.; невязка 4.05e-13
+[11:21:07] Расчёт: interactive; сетка 320; transport; граф WebGPU; FEM CPU; 62.20 мс; 279514 треуг.; невязка 5.16e-13
+[11:21:07] Расчёт: interactive; сетка 320; transport; граф WebGPU; FEM CPU; 88.20 мс; 279514 треуг.; невязка 3.94e-13
+[11:21:07] Расчёт: interactive; сетка 320; transport; граф WebGPU; FEM CPU; 68.80 мс; 279514 треуг.; невязка 4.34e-13
+[11:21:07] Расчёт: interactive; сетка 320; transport; граф WebGPU; FEM CPU; 82.60 мс; 279514 треуг.; невязка 6.44e-13
+[11:21:08] Расчёт: interactive; сетка 320; sdf; граф CPU; FEM CPU; 319.10 мс; 277504 треуг.; невязка 4.87e-13
+[11:21:08] Расчёт: interactive; сетка 320; sdf; граф CPU; FEM CPU; 294.30 мс; 277504 треуг.; невязка 5.71e-13
+[11:21:08] Расчёт: interactive; сетка 320; transport; граф WebGPU; FEM CPU; 83.20 мс; 279514 треуг.; невязка 5.51e-13
+[11:21:08] Расчёт: interactive; сетка 320; transport; граф WebGPU; FEM CPU; 80.00 мс; 279514 треуг.; невязка 3.78e-13
+[11:21:08] Расчёт: interactive; сетка 320; transport; граф WebGPU; FEM CPU; 82.60 мс; 279514 треуг.; невязка 4.92e-13
+[11:21:08] Расчёт: interactive; сетка 320; transport; граф WebGPU; FEM CPU; 77.50 мс; 279514 треуг.; невязка 3.37e-13
+[11:21:08] Расчёт: interactive; сетка 320; transport; граф WebGPU; FEM CPU; 82.10 мс; 279514 треуг.; невязка 5.86e-13
+[11:21:10] Расчёт: preview; сетка 320; sdf; граф CPU; FEM CPU; 1834.20 мс; 284640 треуг.; невязка 3.78e-13
+[11:21:40] Параметр: symmetry: [true,false,false]
+[11:21:42] Расчёт: preview; сетка 320; sdf; граф CPU; FEM CPU; 2431.70 мс; 298510 треуг.; невязка 5.12e-13
+[11:21:58] Параметр: symmetry: [false,false,false]
+[11:22:00] Расчёт: preview; сетка 320; sdf; граф cache; FEM CPU; 2030.20 мс; 284640 треуг.; невязка 3.78e-13
+[11:22:21] Параметр: symmetry: [true,false,false]
+[11:22:23] Расчёт: preview; сетка 320; sdf; граф cache; FEM CPU; 2062.70 мс; 298510 треуг.; невязка 5.12e-13
+[11:22:51] Тест GPU: Сетка 320; 2 прогрева + 8 измерений; медиана 400.50 мс, P95 416.00 мс; worker + передача 402.20 мс. Граф: CPU; FEM: CPU; поверхность: SDF
+[11:23:02] Тест GPU: Сетка 320; 2 прогрева + 8 измерений; медиана 406.10 мс, P95 418.20 мс; worker + передача 407.85 мс. Граф: CPU; FEM: CPU; поверхность: SDF
+[11:23:09] Параметр: femPolicy: "gpu"
+[11:23:13] Расчёт: preview; сетка 320; sdf; граф cache; FEM CPU; 3383.40 мс; 298510 треуг.; невязка 5.12e-13
+[11:23:23] Тест GPU: Сетка 320; 2 прогрева + 8 измерений; медиана 674.05 мс, P95 696.90 мс; worker + передача 675.90 мс. Граф: CPU; FEM: CPU; поверхность: SDF
+[11:23:29] Параметр: femPolicy: "cpu"
+[11:23:31] Расчёт: preview; сетка 320; sdf; граф cache; FEM CPU; 1900.70 мс; 298510 треуг.; невязка 5.12e-13
+[11:23:33] Расчёт: interactive; сетка 320; sdf; граф cache; FEM deferred; 167.70 мс; 298508 треуг.; невязка 0.00e+0
+[11:23:34] Расчёт: interactive; сетка 320; transport; граф WebGPU; FEM CPU; 584.10 мс; 298510 треуг.; невязка 7.31e-13
+[11:23:34] Расчёт: interactive; сетка 320; transport; граф WebGPU; FEM CPU; 101.50 мс; 298510 треуг.; невязка 4.24e-13
+[11:23:34] Расчёт: interactive; сетка 320; transport; граф WebGPU; FEM CPU; 74.70 мс; 298510 треуг.; невязка 5.89e-13
+[11:23:34] Расчёт: interactive; сетка 320; transport; граф WebGPU; FEM CPU; 64.40 мс; 298510 треуг.; невязка 5.10e-13
+[11:23:34] Расчёт: interactive; сетка 320; transport; граф WebGPU; FEM CPU; 127.80 мс; 298510 треуг.; невязка 4.27e-13
+[11:23:34] Расчёт: interactive; сетка 320; transport; граф WebGPU; FEM CPU; 164.20 мс; 298510 треуг.; невязка 4.06e-13
+[11:23:34] Расчёт: interactive; сетка 320; transport; граф WebGPU; FEM CPU; 149.30 мс; 298510 треуг.; невязка 4.71e-13
+[11:23:34] Расчёт: interactive; сетка 320; transport; граф WebGPU; FEM CPU; 101.80 мс; 298510 треуг.; невязка 2.87e-13
+[11:23:34] Расчёт: interactive; сетка 320; transport; граф WebGPU; FEM CPU; 110.60 мс; 298510 треуг.; невязка 4.55e-13
+[11:23:35] Расчёт: interactive; сетка 320; transport; граф WebGPU; FEM CPU; 88.50 мс; 298510 треуг.; невязка 4.86e-13
+[11:23:35] Расчёт: interactive; сетка 320; transport; граф WebGPU; FEM CPU; 76.50 мс; 298510 треуг.; невязка 3.94e-13
+[11:23:35] Расчёт: interactive; сетка 320; transport; граф WebGPU; FEM CPU; 77.40 мс; 298510 треуг.; невязка 2.98e-13
+[11:23:37] Расчёт: preview; сетка 320; sdf; граф CPU; FEM CPU; 1924.70 мс; 297984 треуг.; невязка 4.90e-13
+[11:23:45] Тест GPU: Сетка 320; 2 прогрева + 8 измерений; медиана 405.65 мс, P95 430.20 мс; worker + передача 406.75 мс. Граф: CPU; FEM: CPU; поверхность: SDF
