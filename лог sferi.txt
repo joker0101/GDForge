@@ -1,0 +1,73 @@
+GD Creator 5.4 | Diagnostic log
+Model: Сфеты 3.stl
+Dimensions: 13812.9775390625 x 3000.001708984375 x 3000.00048828125 mm
+Material: alsi10mg
+Features: 4
+Settings: {"fraction":0.18,"minRadius":0.009266647950307714,"blend":0.017374964906826964,"branches":3,"frameStyle":"balanced","adapt":false,"envelope":false,"designMode":"exact","exactDenseMesh":true,"resolution":320,"projection":true,"clearance":0.05,"force":1000,"direction":[0,0,-1],"elasticModulus":70000,"poisson":0.33,"yieldStrength":230,"preferGPU":true,"allowSoftwareGPU":false,"symmetry":[false,false,false],"loadSymmetry":[false,false,false],"density":2670,"damping":0.02,"safetyTarget":2,"memberScale":{},"microPattern":"solid","microDensity":0.45,"microStrands":6,"microTwist":1,"microSymmetric":true,"microSeed":1,"branchProfile":0,"branchAspect":0.6,"deflectionTarget":0,"loadBuildup":0.12,"supportBuildup":0,"bossBlend":0.03,"bossFlare":0.7,"bossFlareLength":2,"noBossWrap":true,"manualPaths":false}
+Result: {"quality":"preview","backend":"CPU worker","backends":{"graph":"CPU","field":"CPU","mesh":"CPU","fem":"CPU","domain":"CPU","projection":"CPU","analysis":"WebGPU"},"fem":{"backend":"CPU Cholesky","rhs":0,"rounds":0,"iterations":0,"residual":1.9585639225307476e-13,"ms":0,"warm":false,"note":"Подбор сечений: WebGPU PCG; финальная проверка — Холецкий"},"resolution":320,"timings":{"route":52.29999999701977,"fem":6679.30000000447,"domain":0,"graph":6731.60000000149,"field":433.79999999701977,"mesh":79.60000000149012,"total":7245},"mesh":{"triangles":224276,"boundaryEdges":0,"components":1},"retopo":null,"simp":null,"graph":{"nodes":1552,"edges":4652},"solver":{"valid":true,"reaction":[-1.375610736431554e-10,3.6564262728688846e-10,999.999999999028],"maxStress":0.014294843208215478,"displacementMm":0.00005304212289731346,"frequency":14.100751152039992,"cases":[{"name":"Статика","maxStress":0.014294843208215478,"displacementMm":0.00005304212289731346}],"buckling":34066.27627997788},"design":{"score":60.1,"safety":11846.580633735735,"massRatio":1.0144023521596939},"loadTest":null,"warnings":["«Сотовые рёбра 1»: 1515 сотовых ячеек (центроидная диаграмма Вороного по поверхности, 74% шестиугольников), сторона ~180 мм, разброс площади 10%.","Сотовые рёбра: 1515 ячеек равномерно по всей поверхности (74% шестиугольников, разброс площади 10%), сторона ячейки ≈ 179.9 мм."]}
+--- Actions ---
+[09:41:51] Модель: Сфеты 3.stl: 13813.0 × 3000.0 × 3000.0 мм (настройки сброшены)
+[09:41:51] Расчёт: preview; сетка 72; sdf; граф CPU; FEM CPU; 409.90 мс; 6688 треуг.; невязка 1.98e-12
+[09:42:00] Параметр: designMode: exact
+[09:42:01] Расчёт: preview; сетка 96; exact; граф CPU; FEM CPU; 60.50 мс; 7920 треуг.; невязка 2.39e-14
+[09:42:04] Параметр: symmetry: [false,false,false]
+[09:42:04] Расчёт: preview; сетка 96; exact; граф CPU; FEM CPU; 100.20 мс; 7920 треуг.; невязка 5.40e-14
+[09:42:06] Параметр: resolution: 264
+[09:42:06] Расчёт: interactive; сетка 72; exact; граф cache; FEM deferred; 0.50 мс; 7920 треуг.; невязка 0.00e+0
+[09:42:06] Расчёт: interactive; сетка 264; exact; граф cache; FEM deferred; 0.40 мс; 7920 треуг.; невязка 0.00e+0
+[09:42:07] Расчёт: preview; сетка 264; exact; граф cache; FEM CPU; 100.20 мс; 7920 треуг.; невязка 5.40e-14
+[09:42:12] Рёбра жёсткости: Сотовые рёбра 1: 5 · 34×42 мм
+[09:42:18] Расчёт: preview; сетка 320; hull; граф CPU; FEM CPU; 5975.10 мс; 177008 треуг.; невязка 1.86e-13
+[09:42:43] Изменение элемента: f-mxe3fusm-29: ribCount
+[09:42:43] Расчёт: interactive; сетка 320; hull; граф cache; FEM deferred; 175.60 мс; 75086 треуг.; невязка 0.00e+0
+[09:42:43] Изменение элемента: f-mxe3fusm-29: ribCount
+[09:42:44] Расчёт: interactive; сетка 320; hull; граф CPU; FEM deferred; 1080.00 мс; 46816 треуг.; невязка 0.00e+0
+[09:42:45] Расчёт: preview; сетка 320; hull; граф CPU; FEM CPU; 529.30 мс; 42432 треуг.; невязка 8.80e-14
+[09:42:46] Изменение элемента: f-mxe3fusm-29: ribCount
+[09:42:46] Расчёт: interactive; сетка 320; hull; граф cache; FEM deferred; 27.70 мс; 12760 треуг.; невязка 0.00e+0
+[09:42:47] Расчёт: interactive; сетка 320; hull; граф CPU; FEM deferred; 495.10 мс; 27940 треуг.; невязка 0.00e+0
+[09:42:47] Изменение элемента: f-mxe3fusm-29: ribCount
+[09:42:49] Расчёт: preview; сетка 320; hull; граф cache; FEM CPU; 1596.10 мс; 124046 треуг.; невязка 1.47e-13
+[09:42:50] Изменение элемента: f-mxe3fusm-29: ribCount
+[09:42:50] Расчёт: interactive; сетка 320; hull; граф cache; FEM deferred; 101.50 мс; 46816 треуг.; невязка 0.00e+0
+[09:42:51] Расчёт: interactive; сетка 320; hull; граф CPU; FEM deferred; 1412.00 мс; 75086 треуг.; невязка 0.00e+0
+[09:42:52] Изменение элемента: f-mxe3fusm-29: ribCount
+[09:43:05] Расчёт: preview; сетка 320; hull; граф CPU; FEM CPU; 9392.10 мс; 224276 треуг.; невязка 1.96e-13
+[09:43:21] Параметр: resolution: 120
+[09:43:22] Расчёт: interactive; сетка 320; hull; граф cache; FEM deferred; 225.50 мс; 98846 треуг.; невязка 0.00e+0
+[09:43:26] Расчёт: preview; сетка 320; hull; граф cache; FEM CPU; 4256.60 мс; 224276 треуг.; невязка 1.96e-13
+[09:43:31] Параметр: resolution: 320
+[09:43:31] Расчёт: interactive; сетка 320; hull; граф cache; FEM deferred; 206.90 мс; 98846 треуг.; невязка 0.00e+0
+[09:43:35] Расчёт: preview; сетка 320; hull; граф cache; FEM CPU; 4170.30 мс; 224276 треуг.; невязка 1.96e-13
+[09:43:51] Расчёт: interactive; сетка 320; hull; граф cache; FEM deferred; 228.30 мс; 98846 треуг.; невязка 0.00e+0
+[09:43:51] Расчёт: interactive; сетка 320; hull; граф CPU; FEM deferred; 276.00 мс; 98846 треуг.; невязка 0.00e+0
+[09:43:51] Расчёт: interactive; сетка 320; hull; граф CPU; FEM deferred; 268.00 мс; 98846 треуг.; невязка 0.00e+0
+[09:43:51] Расчёт: interactive; сетка 320; hull; граф cache; FEM deferred; 4.60 мс; 98846 треуг.; невязка 0.00e+0
+[09:43:51] Расчёт: interactive; сетка 320; hull; граф cache; FEM deferred; 4.40 мс; 98846 треуг.; невязка 0.00e+0
+[09:43:51] Расчёт: interactive; сетка 320; hull; граф cache; FEM deferred; 4.20 мс; 98846 треуг.; невязка 0.00e+0
+[09:43:52] Расчёт: interactive; сетка 320; hull; граф cache; FEM deferred; 4.30 мс; 98846 треуг.; невязка 0.00e+0
+[09:43:52] Расчёт: interactive; сетка 320; hull; граф cache; FEM deferred; 4.80 мс; 98846 треуг.; невязка 0.00e+0
+[09:43:52] Расчёт: interactive; сетка 320; hull; граф cache; FEM deferred; 4.50 мс; 98846 треуг.; невязка 0.00e+0
+[09:43:52] Расчёт: interactive; сетка 320; hull; граф CPU; FEM deferred; 257.10 мс; 98846 треуг.; невязка 0.00e+0
+[09:43:52] Расчёт: interactive; сетка 320; hull; граф cache; FEM deferred; 4.00 мс; 98846 треуг.; невязка 0.00e+0
+[09:43:52] Расчёт: interactive; сетка 320; hull; граф cache; FEM deferred; 4.20 мс; 98846 треуг.; невязка 0.00e+0
+[09:43:53] Расчёт: interactive; сетка 320; hull; граф CPU; FEM deferred; 253.40 мс; 98846 треуг.; невязка 0.00e+0
+[09:43:53] Расчёт: interactive; сетка 320; hull; граф CPU; FEM deferred; 244.80 мс; 98846 треуг.; невязка 0.00e+0
+[09:43:53] Расчёт: interactive; сетка 320; hull; граф cache; FEM deferred; 214.80 мс; 98846 треуг.; невязка 0.00e+0
+[09:44:01] Расчёт: preview; сетка 320; hull; граф cache; FEM CPU; 7313.00 мс; 224276 треуг.; невязка 1.96e-13
+[09:44:14] Расчёт: interactive; сетка 320; hull; граф cache; FEM deferred; 224.90 мс; 98846 треуг.; невязка 0.00e+0
+[09:44:14] Расчёт: interactive; сетка 320; hull; граф CPU; FEM deferred; 282.90 мс; 98846 треуг.; невязка 0.00e+0
+[09:44:14] Расчёт: interactive; сетка 320; hull; граф CPU; FEM deferred; 265.70 мс; 98846 треуг.; невязка 0.00e+0
+[09:44:15] Расчёт: interactive; сетка 320; hull; граф CPU; FEM deferred; 258.80 мс; 98846 треуг.; невязка 0.00e+0
+[09:44:15] Расчёт: interactive; сетка 320; hull; граф CPU; FEM deferred; 246.60 мс; 98846 треуг.; невязка 0.00e+0
+[09:44:15] Расчёт: interactive; сетка 320; hull; граф cache; FEM deferred; 206.60 мс; 98846 треуг.; невязка 0.00e+0
+[09:44:15] Расчёт: interactive; сетка 320; hull; граф CPU; FEM deferred; 249.80 мс; 98846 треуг.; невязка 0.00e+0
+[09:44:16] Расчёт: interactive; сетка 320; hull; граф cache; FEM deferred; 213.50 мс; 98846 треуг.; невязка 0.00e+0
+[09:44:20] Расчёт: preview; сетка 320; hull; граф cache; FEM CPU; 4270.80 мс; 224276 треуг.; невязка 1.96e-13
+[09:44:23] Изменение элемента: f-mxe3fusm-29: ribSide
+[09:44:26] Расчёт: preview; сетка 320; hull; граф CPU; FEM CPU; 3699.80 мс; 7280 треуг.; невязка 1.96e-13
+[09:44:35] Изменение элемента: f-mxe3fusm-29: ribSide
+[09:44:41] Расчёт: preview; сетка 320; hull; граф cache; FEM CPU; 5752.00 мс; 224276 треуг.; невязка 1.96e-13
+[09:44:49] Изменение элемента: f-mxe3fusm-29: ribCount
+[09:44:50] Расчёт: interactive; сетка 320; hull; граф cache; FEM deferred; 215.30 мс; 98846 треуг.; невязка 0.00e+0
+[09:44:57] Расчёт: preview; сетка 320; hull; граф CPU; FEM CPU; 7245.00 мс; 224276 треуг.; невязка 1.96e-13
